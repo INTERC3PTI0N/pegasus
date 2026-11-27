@@ -17,6 +17,8 @@ export interface FeatureRowProps {
   reverse?: boolean;      // image on the right instead of left
   imageFit?: 'cover' | 'contain'; // contain = show a cut-out product whole
   id?: string;
+  /** Optional boxed note under the body, e.g. the Masterclass credential block. */
+  note?: { title: string; text: string };
 }
 
 /**
@@ -37,6 +39,7 @@ export default function FeatureRow({
   reverse = false,
   imageFit = 'cover',
   id,
+  note,
 }: FeatureRowProps) {
   return (
     <section
@@ -104,6 +107,13 @@ export default function FeatureRow({
           <p className="text-sm md:text-base text-silver leading-[1.9] max-w-md">
             {body}
           </p>
+
+          {note?.text && (
+            <div className="border-l-2 border-accent bg-white/70 pl-5 pr-4 py-4 max-w-md">
+              {note.title && <p className="mono-tag text-[11px] text-accent mb-2">{note.title}</p>}
+              <p className="text-sm text-ink/80 leading-relaxed">{note.text}</p>
+            </div>
+          )}
 
           {href && (
             <Link

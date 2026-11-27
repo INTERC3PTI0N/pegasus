@@ -101,9 +101,9 @@
         ]
       }
     ],
-    "copyright": "PEGASUS® · A PRESTO INDUSTRIES BRAND",
-    "privacyUrl": "",
-    "termsUrl": ""
+    "copyright": "PEGASUS® · A Presto Industries (Exports) brand",
+    "privacyUrl": "/privacy",
+    "termsUrl": "/terms"
   },
   "home.hero": {
     "kicker": "PEGASUS® · Hard Rubber (Ebonite) Combs",
@@ -139,7 +139,7 @@
     "sub": "ONE COMB, TWO ADVANTAGES",
     "title": "Rigid when cool. A gentle flex under heat.",
     "body": "Rigid at room temperature for precise, controlled cutting — then gently flexes under heat, gliding through hair without snagging during blow-dry, straightening, and styling. Most combs force stylists to choose between the two. Flexinite® doesn't.",
-    "image": "/images/hero-poster.webp",
+    "image": "/images/pegasus_luxury_salon.jpg",
     "ctaLabel": "How Flexinite® works",
     "ctaHref": "/flexinite"
   },
@@ -147,7 +147,9 @@
     "kicker": "Masterclass",
     "sub": "THE ANDREA BOZZANO TECHNIQUE",
     "title": "Learn the cut, step by step.",
-    "body": "Every PEGASUS® Essential Kit and Mastery Kit carries a scratch-card code. Scan it, create your account and follow complete haircuts with Andrea Bozzano and the PEGASUS® combs he uses. The Essential Kit opens lessons 1–4 for 12 months; the Mastery Kit opens all 10 lessons with unlimited access and the certificate.",
+    "body": "The Andrea Bozzano Technique: step-by-step cutting methods of 5–10 minutes, taught with the PEGASUS® combs he uses. Every PEGASUS® Essential Kit and Mastery Kit carries a scratch-card code — scan it and create your account to begin. The Essential Kit opens lessons 1–4 for 12 months; the Mastery Kit opens all 10 lessons with unlimited access and the certificate.",
+    "credentialTitle": "The certificate",
+    "credentialText": "Complete all 10 lessons with the Mastery Kit to receive a PEGASUS® course certificate, with a unique ID and a QR code that anyone can scan to verify it. It is a PEGASUS® course certificate, not a trade qualification.",
     "image": "/images/kits/mastery-front.webp",
     "ctaLabel": "Start your Masterclass",
     "ctaHref": "/masterclass"
@@ -196,7 +198,7 @@
     "seoDescription": "PEGASUS® is built on Presto Industries' tradition of handmade combs since 1977. Launched in 2012 as the first hard-rubber ebonite comb with Intelligent Flexinite® technology.",
     "kicker": "About Us",
     "title": "Mastery belongs to those who practise it",
-    "image": "/images/hero-poster.webp",
+    "image": "/images/andrea-salon.webp",
     "belief": "Mastery belongs to those with hearts full of passion, and those who find joy in perseverance. It's the quiet skilling up, day after day, which comes from the pursuit of perfection. It's a love of hair and the craft, carried through every hour of practice it takes to earn.\n\nThat is the foundation of PEGASUS®. That same passion drives us to create, to innovate, to shape every tool, comb, or brush, by hand, until it becomes a work of art. Every PEGASUS® comb is an expression of mastery, made to rest easy in your hands.",
     "statementTitle": "Brand statement",
     "statement": "PEGASUS® makes precision hair tools for professional stylists. Built on Presto Industries' tradition of handmade combs since 1977, each hard rubber comb pairs seamless saw-cut teeth with Intelligent Flexinite® technology — engineered to give rigid control when cutting and a controlled flex when styling. Precision when you need control. Ease when you need flow. Mastery in Your Hands.",
@@ -955,5 +957,101 @@
     "email": "info@pegasushairtools.com",
     "dealerText": "For stockists, distributors and trade buyers interested in carrying PEGASUS® combs.",
     "businessText": "For salons, academies and educators — product questions, bulk orders and education partnerships."
+  },
+  "legal.privacy": {
+    "seoTitle": "Privacy Policy — PEGASUS®",
+    "seoDescription": "How PEGASUS® and Presto Industries (Exports) collect, use and protect personal information on this website.",
+    "kicker": "Legal",
+    "title": "Privacy Policy",
+    "updated": "[date]",
+    "notice": "Template for review. The wording in [square brackets] must be completed, and the whole text checked by Presto Industries (Exports)' legal adviser, before this page is relied on.",
+    "sections": [
+      {
+        "heading": "Who we are",
+        "body": "This website is operated by Presto Industries (Exports) (\"we\", \"us\"), owner of the PEGASUS® brand, 215/216, Vasan Udyog Bhavan, 2nd Floor, Senapati Bapat Marg, opp. Phoenix Mill, Lower Parel, Mumbai, Maharashtra 400013, India.\n\nFor any question about this policy or your information, write to info@pegasushairtools.com."
+      },
+      {
+        "heading": "What we collect",
+        "body": "We collect only what you choose to send us, and basic technical information needed to run the website:\n\n- Enquiry and brochure forms: your name, email address, company, country, role, area of interest, your message, and whether you agreed to receive news from us.\n- Masterclass accounts: these are created on the separate PEGASUS® Masterclass portal, which has its own privacy notice.\n- Technical data: your browser's standard request information (such as IP address, browser type and pages visited), kept by our hosting provider in server logs.\n\n[List any analytics or advertising tools here, if added.]"
+      },
+      {
+        "heading": "How we use it",
+        "body": "- To reply to your enquiry and send the brochure or information you asked for.\n- To handle trade, distribution and education enquiries.\n- To send PEGASUS® news, only if you opted in. You can unsubscribe at any time.\n- To keep the website secure and working.\n\nWe do not sell your personal information."
+      },
+      {
+        "heading": "Legal basis",
+        "body": "[Set out the legal basis for processing that applies to you — for example your consent, our legitimate interest in answering enquiries, or steps taken at your request before a contract — under the laws that apply, such as India's Digital Personal Data Protection Act, 2023 and, for visitors in the EU/UK, the GDPR.]"
+      },
+      {
+        "heading": "Who we share it with",
+        "body": "We share information only with service providers that help us run this website and handle enquiries, under their own confidentiality and security terms:\n\n- [Hosting provider — e.g. Vercel Inc.]\n- [Database provider — e.g. Supabase]\n- [Email provider]\n- Google, only if you use the language switch (see Cookies).\n\nThese providers may store data outside India. [Describe safeguards.]\n\nWe may also disclose information where required by law."
+      },
+      {
+        "heading": "Cookies",
+        "body": "The website itself does not use advertising or tracking cookies. If you choose a language with the language switch, a cookie named \"googtrans\" remembers your choice and the page is translated by Google Translate, which may set its own cookies under Google's privacy policy.\n\n[Update this section if analytics are added.]"
+      },
+      {
+        "heading": "How long we keep it",
+        "body": "We keep enquiries for [period] after our last contact with you, then delete them, unless we need them longer for a legal reason or an ongoing business relationship."
+      },
+      {
+        "heading": "Your rights",
+        "body": "Depending on where you live, you may ask to see, correct or delete the personal information we hold about you, withdraw your consent, or object to how we use it. Write to info@pegasushairtools.com and we will reply within [30] days.\n\n[Name a grievance officer / contact person if required.]"
+      },
+      {
+        "heading": "Changes to this policy",
+        "body": "We may update this policy from time to time. The date at the top shows when it last changed."
+      }
+    ]
+  },
+  "legal.terms": {
+    "seoTitle": "Terms & Conditions — PEGASUS®",
+    "seoDescription": "The terms that apply when you use the PEGASUS® website.",
+    "kicker": "Legal",
+    "title": "Terms & Conditions",
+    "updated": "[date]",
+    "notice": "Template for review. The wording in [square brackets] must be completed, and the whole text checked by Presto Industries (Exports)' legal adviser, before this page is relied on.",
+    "sections": [
+      {
+        "heading": "About these terms",
+        "body": "These terms apply to your use of this website, operated by Presto Industries (Exports), owner of the PEGASUS® brand, Lower Parel, Mumbai, India. By using the website you accept them. If you do not agree, please do not use the website."
+      },
+      {
+        "heading": "Products and information",
+        "body": "The website presents PEGASUS® hard rubber (Ebonite) combs and related information. It is not an online shop: no sale is made through it. Product images are illustrative; colours, finishes and sizes may vary slightly. We may change or discontinue products and information without notice.\n\nPrices, availability and terms of sale are agreed directly with us or with our authorised distributors. [Add a reference to trade terms of sale, if any.]"
+      },
+      {
+        "heading": "Enquiries",
+        "body": "Sending an enquiry does not create a contract. We will try to reply promptly but cannot promise a response time."
+      },
+      {
+        "heading": "PEGASUS® Masterclass",
+        "body": "Access to the Masterclass is given with an Essential Kit or Mastery Kit and is governed by the terms of the Masterclass portal. The certificate awarded on completion is a PEGASUS® course certificate, not a trade qualification."
+      },
+      {
+        "heading": "Intellectual property",
+        "body": "PEGASUS®, Flexinite® and \"Mastery in Your Hands\" are trade marks of Presto Industries (Exports). All text, photographs, videos, graphics and logos on this website belong to us or our licensors. You may view and print pages for your own, non-commercial use. Any other use — including copying, reproducing or republishing content — needs our written permission."
+      },
+      {
+        "heading": "Use of the website",
+        "body": "You agree not to misuse the website: for example by trying to gain unauthorised access, interfering with its operation, or submitting false or unlawful content through its forms."
+      },
+      {
+        "heading": "Links to other websites",
+        "body": "Links to other websites, such as social media pages, are provided for convenience. We are not responsible for their content or privacy practices."
+      },
+      {
+        "heading": "Limitation of liability",
+        "body": "The website and its content are provided \"as is\". To the extent the law allows, we are not liable for any loss arising from your use of the website or reliance on its content. Nothing in these terms limits any liability that cannot be limited by law.\n\n[Have this section reviewed by your legal adviser.]"
+      },
+      {
+        "heading": "Governing law",
+        "body": "These terms are governed by the laws of India, and the courts of Mumbai, Maharashtra have exclusive jurisdiction. [Confirm.]"
+      },
+      {
+        "heading": "Changes and contact",
+        "body": "We may update these terms from time to time; the date at the top shows when they last changed. Questions: info@pegasushairtools.com."
+      }
+    ]
   }
 }

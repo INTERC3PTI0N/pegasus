@@ -7,6 +7,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import { Menu, X, ArrowRight } from 'lucide-react';
 
 import type { SiteContent } from '@/lib/cms';
+import LanguageSwitch from '@/components/LanguageSwitch';
 
 export default function SiteHeader({ content }: { content: SiteContent['global.header'] }) {
   const { navLinks, logo, logoOnDark, shopLabel, shopUrl } = content;
@@ -66,7 +67,9 @@ export default function SiteHeader({ content }: { content: SiteContent['global.h
             ))}
           </nav>
 
-          {/* Enquire */}
+          {/* Language + Enquire */}
+          <div className="hidden lg:flex items-center gap-6 shrink-0">
+          <LanguageSwitch tone={solid ? 'dark' : 'light'} />
           <Link
             href={shopUrl}
             className={`hidden lg:inline-flex group items-center gap-1.5 mono-tag text-[11px] px-5 py-2.5 border transition-all cursor-pointer shrink-0 ${
@@ -78,6 +81,7 @@ export default function SiteHeader({ content }: { content: SiteContent['global.h
             {shopLabel}
             <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
           </Link>
+          </div>
 
           {/* Mobile toggle */}
           <button
@@ -122,7 +126,7 @@ export default function SiteHeader({ content }: { content: SiteContent['global.h
               ))}
             </div>
 
-            <div className="border-t border-black/5 pt-6">
+            <div className="border-t border-black/5 pt-6 flex items-center justify-between gap-4">
               <Link
                 href={shopUrl}
                 onClick={() => setMenuOpen(false)}
@@ -130,6 +134,7 @@ export default function SiteHeader({ content }: { content: SiteContent['global.h
               >
                 {shopLabel} <ArrowRight className="w-3.5 h-3.5" />
               </Link>
+              <LanguageSwitch className="text-xs" />
             </div>
           </motion.div>
         )}

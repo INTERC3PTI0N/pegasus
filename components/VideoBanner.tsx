@@ -8,7 +8,7 @@ import type { SiteContent } from '@/lib/cms';
 /**
  * Full-viewport cinematic video hero. A muted, looping reference clip of
  * professional styling sits full-bleed with a centred, minimalist overlay
- * and a scroll cue — the opening banner of the editorial layout.
+ * — the opening banner of the editorial layout.
  */
 export default function VideoBanner({ content: h }: { content: SiteContent['home.hero'] }) {
   return (
@@ -33,7 +33,7 @@ export default function VideoBanner({ content: h }: { content: SiteContent['home
       <div className="absolute inset-0 bg-gradient-to-t from-ink/70 via-transparent to-ink/40" />
 
       {/* Centred hero copy */}
-      <div className="relative z-10 h-full flex flex-col items-center justify-center text-center px-6">
+      <div className="relative z-10 h-full flex flex-col items-center justify-center text-center px-6 pt-24 pb-10 md:pt-0 md:pb-0">
         <motion.span
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -84,22 +84,6 @@ export default function VideoBanner({ content: h }: { content: SiteContent['home
         </motion.div>
       </div>
 
-      {/* Scroll cue */}
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: 1, delay: 1.3 }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2"
-      >
-        <span className="mono-tag text-[10px] text-white/60">SCROLL</span>
-        <span className="relative h-10 w-px bg-white/25 overflow-hidden">
-          <motion.span
-            className="absolute inset-x-0 top-0 h-4 bg-white"
-            animate={{ y: [-16, 40] }}
-            transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
-          />
-        </span>
-      </motion.div>
     </section>
   );
 }

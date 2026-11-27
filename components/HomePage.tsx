@@ -129,6 +129,7 @@ export default function HomePage({ content: c, catalogue }: { content: SiteConte
             body={c['home.masterclass'].body}
             image={c['home.masterclass'].image}
             imageFit="contain"
+            note={{ title: c['home.masterclass'].credentialTitle, text: c['home.masterclass'].credentialText }}
             href={c['home.masterclass'].ctaHref}
             cta={c['home.masterclass'].ctaLabel}
             reverse

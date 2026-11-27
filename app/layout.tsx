@@ -3,7 +3,6 @@ import { Barlow_Condensed } from 'next/font/google';
 import './globals.css'; // Global styles
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
-import CombCursor from '@/components/CombCursor';
 import { getContent, isPreview } from '@/lib/cms';
 
 // Brand typography (Guidelines §16): DIN Condensed for headlines, Helvetica for body.
@@ -33,7 +32,6 @@ export default async function RootLayout({children}: {children: React.ReactNode}
             <a href="/api/preview/exit" className="underline hover:text-accent">Exit preview</a>
           </div>
         )}
-        <CombCursor />
         <SiteHeader content={content['global.header']} />
         {children}
         <SiteFooter content={content['global.footer']} header={content['global.header']} />
