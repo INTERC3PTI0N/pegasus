@@ -17,7 +17,7 @@ export default async function FlexinitePage() {
     <main className="pt-32 md:pt-40 pb-24 px-6 md:px-12 lg:px-24">
       <PageHeader kicker={f.kicker} title={f.title} intro={f.intro} />
 
-      <section className="max-w-6xl mx-auto mt-14 aspect-[21/9] overflow-hidden">
+      <section className="max-w-6xl mx-auto mt-14 aspect-video overflow-hidden">
         <img src={f.image} alt="A PEGASUS® comb in use while cutting" className="w-full h-full object-cover" draggable={false} />
       </section>
 
