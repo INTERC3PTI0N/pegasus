@@ -3,7 +3,6 @@ import Link from 'next/link';
 import PageHeader from '@/components/PageHeader';
 import ProductCard from '@/components/ProductCard';
 import { getContent, type Catalogue, type Product } from '@/lib/cms';
-import { byModel } from '@/lib/products';
 
 export async function generateMetadata(): Promise<Metadata> {
   const c = (await getContent())['products.catalogue'];
@@ -33,7 +32,7 @@ export default async function ProductsPage({ searchParams }: { searchParams: Pro
 
   // "All hair types" combs suit any hair, so they stay in every hair-type filter.
   const matchesHair = (types: string[]) => !hair || types.includes(hair.id) || (hair.id !== 'all' && types.includes('all'));
-  const all = [...c.products].sort(byModel);
+  const all = c.products; // catalogue order: grouped by function, as in the printed catalogue
   const products = all.filter((p) => (!fn || p.function === fn.id) && matchesHair(p.hairTypes));
   const count = (id: string) => all.filter((p) => p.function === id && matchesHair(p.hairTypes)).length;
 
@@ -66,9 +65,9 @@ export default async function ProductsPage({ searchParams }: { searchParams: Pro
       {/* The whole range at a glance */}
       {showMatrix && (
         <section id="range" className="max-w-6xl mx-auto mt-20 scroll-mt-28">
-          <p className="mono-tag text-xs text-accent mb-3">The range at a glance</p>
-          <h2 className="editorial-text text-3xl md:text-5xl text-ink mb-3">Every comb, by function and hair type</h2>
-          <p className="text-sm text-silver mb-8 max-w-2xl">Find the job in the left column, then the hair in the chair. Each number opens that comb; the full list follows below.</p>
+          <p className="mono-tag text-xs text-accent mb-3">{c.rangeKicker}</p>
+          <h2 className="editorial-text text-3xl md:text-5xl text-ink mb-3">{c.rangeTitle}</h2>
+          <p className="text-sm text-silver mb-8 max-w-2xl">{c.rangeIntro} Each number opens that comb.</p>
           <div className="overflow-x-auto border border-black/10">
             <table className="w-full min-w-[760px] border-collapse text-left">
               <thead>

@@ -280,8 +280,8 @@
     "seoTitle": "PEGASUS® Hard Rubber (Ebonite) Combs — by function and hair type",
     "seoDescription": "Sixty-five PEGASUS® hard rubber combs in six functions: Detangle & Prep, Cut & Section, Colour & Foil, Barbering & Fade, Finish & Style and Carry & Care — tagged by hair type.",
     "kicker": "Products",
-    "title": "PEGASUS® Hard Rubber (Ebonite) Combs",
-    "intro": "Sixty-five combs, six functions, five hair-type tags. Choose by the job in hand, then by the hair in the chair.",
+    "title": "Sixty-five combs. Six functions.",
+    "intro": "Every comb, classified by what it does. Each comb appears once, under its main function, with the hair types it suits and one line on its use — so the range reads the way a lesson is planned: by the service and the hair in front of you.",
     "advantages": [
       {
         "title": "Seamless saw-cut teeth",
@@ -301,648 +301,861 @@
       {
         "id": "detangle",
         "name": "Detangle & Prep",
-        "purpose": "The first pass of every service: opening the hair without pulling it."
+        "purpose": "The first pass of every service: opening the hair without pulling it, so it is ready to cut and the client stays relaxed."
       },
       {
         "id": "cut",
         "name": "Cut & Section",
-        "purpose": "The clean parting and controlled section a cut is built on."
+        "purpose": "The clean parting and the controlled section a cut is built on, from fine hair to long, thick hair."
       },
       {
         "id": "colour",
         "name": "Colour & Foil",
-        "purpose": "Tail combs for partings, weaving and foil placement."
+        "purpose": "Tail combs for partings, weaving and foil placement, from narrow sections to full panels."
       },
       {
         "id": "barber",
         "name": "Barbering & Fade",
-        "purpose": "Men's cuts and fades, by zone of the head and hold needed."
+        "purpose": "Combs for men's cuts and fades, chosen by the zone of the head and the hold the barber needs."
       },
       {
         "id": "finish",
         "name": "Finish & Style",
-        "purpose": "Brush-free blow-drying, root lift and curl definition."
+        "purpose": "Brush-free blow-drying, root lift and curl definition: the part of the service the client sees completed."
       },
       {
         "id": "carry",
         "name": "Carry & Care",
-        "purpose": "Pocket combs for everyday carry, and a nit and lice comb."
+        "purpose": "Pocket combs for everyday carry, and a very fine comb for lice detection."
       }
     ],
     "hairTypes": [
       {
         "id": "fine",
         "name": "Fine",
-        "desc": "Fine and fragile hair, the narrowest tension window, where the comb must add no drag."
+        "desc": "Fine and fragile hair: the narrowest tension window, where the comb must add no drag."
       },
       {
         "id": "medium",
         "name": "Medium",
-        "desc": "Medium and mixed hair."
+        "desc": "Medium and mixed hair: the teaching baseline, and where most of the range sits."
       },
       {
         "id": "thick",
         "name": "Thick",
-        "desc": "Thick and coarse hair, where reach and body matter."
+        "desc": "Thick and coarse hair: it resists the comb, so body and reach matter."
       },
       {
         "id": "curly",
         "name": "Curly",
-        "desc": "Curly and coily hair, to separate the pattern and never comb it straight."
+        "desc": "Curly and coily hair: separate the pattern, never comb it straight."
       },
       {
         "id": "all",
         "name": "All hair types",
-        "desc": "Chosen by the zone of the head or the job, not the hair."
+        "desc": "Chosen by the zone of the head or the job, not by the hair."
       }
     ],
     "products": [
       {
-        "model": "101",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/101.webp"
-      },
-      {
-        "model": "102",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/102.webp"
-      },
-      {
-        "model": "103",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/103.webp"
-      },
-      {
-        "model": "104",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/104.webp"
-      },
-      {
-        "model": "105",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/105.webp"
-      },
-      {
-        "model": "121",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/121.webp"
-      },
-      {
-        "model": "122",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/122.webp"
-      },
-      {
-        "model": "123",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/123.webp"
-      },
-      {
-        "model": "124",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/124.webp"
-      },
-      {
-        "model": "125",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/125.webp"
-      },
-      {
-        "model": "126",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/126.webp"
-      },
-      {
-        "model": "131",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/131.webp"
-      },
-      {
-        "model": "132",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/132.webp"
-      },
-      {
-        "model": "133",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/133.webp"
-      },
-      {
-        "model": "134",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/134.webp"
-      },
-      {
-        "model": "135",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/135.webp"
-      },
-      {
-        "model": "141",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/141.webp"
-      },
-      {
-        "model": "142",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/142.webp"
-      },
-      {
-        "model": "143",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/143.webp"
-      },
-      {
-        "model": "150",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/150.webp"
-      },
-      {
-        "model": "201",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/201.webp"
-      },
-      {
         "model": "202",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
+        "name": "Rounded-Tooth Detangling Comb",
+        "function": "detangle",
+        "hairTypes": [
+          "fine"
+        ],
+        "size": "7.3\" / 18.6cm",
+        "description": "Gentle comb-through on fine hair or a sensitive scalp.",
+        "detail": "Rounded tips, seamless teeth",
         "image": "/images/products/202.webp"
       },
       {
-        "model": "203",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/203.webp"
+        "model": "611",
+        "name": "Heavy Dressing Comb",
+        "function": "detangle",
+        "hairTypes": [
+          "fine",
+          "curly"
+        ],
+        "size": "8.9\" / 22.8cm · 0.75cm body",
+        "description": "Firm control without drag at the tooth base, for fine hair on a sensitive scalp.",
+        "detail": "Smooth tooth base",
+        "image": "/images/products/611.webp"
+      },
+      {
+        "model": "201",
+        "name": "Coarse & Fine Dressing Comb",
+        "function": "detangle",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "7\" / 17.8cm",
+        "description": "Coarse detangle and fine finish in one stroke, before a short or dry cut.",
+        "detail": "Two tooth densities in one row",
+        "image": "/images/products/201.webp"
       },
       {
         "model": "204",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
+        "name": "Wide & Fine Dressing Comb",
+        "function": "detangle",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "7\" / 17.8cm",
+        "description": "Detangle, then refine, on mixed-texture hair with no comb change.",
+        "detail": "Coarse-to-fine row",
         "image": "/images/products/204.webp"
       },
       {
         "model": "205",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
+        "name": "All-Purpose Dressing Comb",
+        "function": "detangle",
+        "hairTypes": [
+          "fine",
+          "medium"
+        ],
+        "size": "7\" / 17.8cm",
+        "description": "The everyday all-purpose short comb.",
+        "detail": "Plain all-purpose short comb",
         "image": "/images/products/205.webp"
       },
       {
-        "model": "210",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/210.webp"
+        "model": "406",
+        "name": "Wide-Tooth Comb",
+        "function": "detangle",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "7.3\" / 18.6cm",
+        "description": "Detangling held in the palm: nape, ear line and parting.",
+        "detail": "No handle, medium-wide teeth",
+        "image": "/images/products/406.webp"
       },
       {
-        "model": "211",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/211.webp"
-      },
-      {
-        "model": "212",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/212.webp"
-      },
-      {
-        "model": "215",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/215.webp"
-      },
-      {
-        "model": "301",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/301.webp"
-      },
-      {
-        "model": "302",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/302.webp"
-      },
-      {
-        "model": "303",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/303.webp"
+        "model": "404",
+        "name": "Deep Wide-Tooth Comb",
+        "function": "detangle",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "7.2\" / 18.4cm",
+        "description": "Mid-size handle-free detangling.",
+        "detail": "No handle, wider gap than 402",
+        "image": "/images/products/404.webp"
       },
       {
         "model": "401",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
+        "name": "Curved Wide & Fine Comb",
+        "function": "detangle",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "7.5\" / 19.3cm",
+        "description": "Handle-free detangling that follows the curve of the head.",
+        "detail": "No handle, curved profile",
         "image": "/images/products/401.webp"
       },
       {
         "model": "402",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
+        "name": "Pocket Wide-Tooth Comb",
+        "function": "detangle",
+        "hairTypes": [
+          "fine",
+          "medium"
+        ],
+        "size": "4.8\" / 12.4cm",
+        "description": "Detangling in tight spaces, and a comb for the apron or travel.",
+        "detail": "Compact, no handle",
         "image": "/images/products/402.webp"
       },
       {
-        "model": "404",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/404.webp"
-      },
-      {
-        "model": "406",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/406.webp"
-      },
-      {
-        "model": "501",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/501.webp"
-      },
-      {
-        "model": "502",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/502.webp"
-      },
-      {
-        "model": "503",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/503.webp"
-      },
-      {
-        "model": "504",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/504.webp"
-      },
-      {
-        "model": "505",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/505.webp"
-      },
-      {
-        "model": "506",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/506.webp"
-      },
-      {
         "model": "508",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
+        "name": "Wide-Tooth Tail Comb",
+        "function": "detangle",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "7.3\" / 18.6cm",
+        "description": "Detangle, then style, with one tool.",
+        "detail": "Wide tooth and a gripped tail",
         "image": "/images/products/508.webp"
       },
       {
+        "model": "501",
+        "name": "Detangling Handle Comb",
+        "function": "detangle",
+        "hairTypes": [
+          "thick"
+        ],
+        "size": "9\" / 22.8cm",
+        "description": "Everyday detangling on wet or thick hair: the first pass of nearly every service.",
+        "detail": "Handle, standard wide teeth",
+        "image": "/images/products/501.webp"
+      },
+      {
         "model": "510",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
+        "name": "Large Rake Comb",
+        "function": "detangle",
+        "hairTypes": [
+          "thick",
+          "curly"
+        ],
+        "size": "9.1\" / 23.2cm",
+        "description": "Full-head work on wet, very thick or curly hair.",
+        "detail": "Largest, widest teeth in the range",
         "image": "/images/products/510.webp"
       },
       {
+        "model": "503",
+        "name": "Close-Tooth Handle Comb",
+        "function": "detangle",
+        "hairTypes": [
+          "thick"
+        ],
+        "size": "8.4\" / 21.5cm",
+        "description": "Detangling wavy or loosely curled hair.",
+        "detail": "Handle, denser wide teeth",
+        "image": "/images/products/503.webp"
+      },
+      {
+        "model": "502",
+        "name": "Curl Detangling Comb",
+        "function": "detangle",
+        "hairTypes": [
+          "curly"
+        ],
+        "size": "9\" / 22.8cm",
+        "description": "Separates and defines curls without combing the pattern straight.",
+        "detail": "Handle, flared teeth",
+        "image": "/images/products/502.webp"
+      },
+      {
+        "model": "506",
+        "name": "Short Rake Comb",
+        "function": "detangle",
+        "hairTypes": [
+          "thick",
+          "curly"
+        ],
+        "size": "6.4\" / 16.5cm",
+        "description": "Detangling very thick, curly or coily hair with the least resistance.",
+        "detail": "Handle, six big teeth",
+        "image": "/images/products/506.webp"
+      },
+      {
+        "model": "504",
+        "name": "Metal-Pin Afro Pick",
+        "function": "detangle",
+        "hairTypes": [
+          "curly"
+        ],
+        "size": "7.2\" / 18.4cm",
+        "description": "Lifts and separates dense or tight coils.",
+        "detail": "Pick with metal tines",
+        "image": "/images/products/504.webp"
+      },
+      {
+        "model": "103",
+        "name": "Fine Pin-Tail Comb",
+        "function": "cut",
+        "hairTypes": [
+          "fine"
+        ],
+        "size": "9.5\" / 24.3cm · Tail 4.8\" / 12.3cm",
+        "description": "Precision dry cutting and clean partings on fine hair.",
+        "detail": "Metal tip, fine rounded teeth",
+        "image": "/images/products/103.webp"
+      },
+      {
+        "model": "211",
+        "name": "Sectioning Cutting Comb",
+        "function": "cut",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "8.4\" / 21.4cm",
+        "description": "Fast, clean horizontal sectioning before a cut.",
+        "detail": "Wider tooth gap",
+        "image": "/images/products/211.webp"
+      },
+      {
+        "model": "609",
+        "name": "Thin Cutting Comb",
+        "function": "cut",
+        "hairTypes": [
+          "fine"
+        ],
+        "size": "8.3\" / 21.2cm",
+        "description": "Light, low-tension cutting and sectioning on fine or fragile hair.",
+        "detail": "Thinnest body: 0.5cm",
+        "image": "/images/products/609.webp"
+      },
+      {
+        "model": "210",
+        "name": "Flat Cutting Comb",
+        "function": "cut",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "8.4\" / 21.4cm",
+        "description": "General-purpose cutting.",
+        "detail": "Standard cutting comb",
+        "image": "/images/products/210.webp"
+      },
+      {
+        "model": "608",
+        "name": "All-Purpose Cutting Comb",
+        "function": "cut",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "8\" / 20.4cm",
+        "description": "The everyday long cutting comb.",
+        "detail": "Standard tapered body",
+        "image": "/images/products/608.webp"
+      },
+      {
+        "model": "212",
+        "name": "Wide & Fine Cutting Comb",
+        "function": "cut",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "8.4\" / 21.4cm",
+        "description": "General-purpose cutting.",
+        "detail": "Wide-spaced coarse side",
+        "image": "/images/products/212.webp"
+      },
+      {
+        "model": "610",
+        "name": "Heavy Cutting Comb",
+        "function": "cut",
+        "hairTypes": [
+          "thick"
+        ],
+        "size": "8.9\" / 22.8cm · 0.75cm body",
+        "description": "Rigid control on thick or coarse hair, with a one-handed hold.",
+        "detail": "Thumb notch",
+        "image": "/images/products/610.webp"
+      },
+      {
+        "model": "215",
+        "name": "Long Thumb-Rest Cutting Comb",
+        "function": "cut",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "9.4\" / 24cm",
+        "description": "Scissor-over-comb on longer lengths, held securely in one hand.",
+        "detail": "Thumb notch in the spine",
+        "image": "/images/products/215.webp"
+      },
+      {
+        "model": "101",
+        "name": "Fine Rat-Tail Comb",
+        "function": "cut",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "7.9\" / 20.3cm",
+        "description": "Everyday sectioning on medium hair.",
+        "detail": "Rat tail, fine teeth",
+        "image": "/images/products/101.webp"
+      },
+      {
+        "model": "131",
+        "name": "Fine Hook-End Tail Comb",
+        "function": "cut",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "8.5\" / 21.8cm",
+        "description": "General-purpose sectioning.",
+        "detail": "Hook end, thumb rest, fine teeth",
+        "image": "/images/products/131.webp"
+      },
+      {
+        "model": "102",
+        "name": "Coarse Rat-Tail Comb",
+        "function": "cut",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "7.9\" / 20.3cm",
+        "description": "Everyday sectioning on medium hair.",
+        "detail": "Rat tail, coarse teeth",
+        "image": "/images/products/102.webp"
+      },
+      {
+        "model": "132",
+        "name": "Coarse Hook-End Tail Comb",
+        "function": "cut",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "8.5\" / 21.8cm",
+        "description": "General-purpose sectioning.",
+        "detail": "Hook end, thumb rest, coarse teeth",
+        "image": "/images/products/132.webp"
+      },
+      {
+        "model": "121",
+        "name": "Fine Round-Tail Comb",
+        "function": "cut",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "8.3\" / 21.3cm",
+        "description": "Sectioning on longer hair.",
+        "detail": "Round tail, fine teeth",
+        "image": "/images/products/121.webp"
+      },
+      {
+        "model": "141",
+        "name": "Long Fine Rat-Tail Comb",
+        "function": "cut",
+        "hairTypes": [
+          "thick"
+        ],
+        "size": "9.3\" / 23.6cm",
+        "description": "Long-hair sectioning and blow-dry lift.",
+        "detail": "Longest rat tail, fine teeth",
+        "image": "/images/products/141.webp"
+      },
+      {
+        "model": "122",
+        "name": "Coarse Round-Tail Comb",
+        "function": "cut",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "8.2\" / 21cm",
+        "description": "Sectioning on longer hair.",
+        "detail": "Round tail, coarse teeth",
+        "image": "/images/products/122.webp"
+      },
+      {
+        "model": "142",
+        "name": "Long Coarse Rat-Tail Comb",
+        "function": "cut",
+        "hairTypes": [
+          "thick"
+        ],
+        "size": "9.4\" / 23.9cm",
+        "description": "Long-hair sectioning and blow-dry lift.",
+        "detail": "Long rat tail, coarse teeth",
+        "image": "/images/products/142.webp"
+      },
+      {
+        "model": "126",
+        "name": "Hook-End Round-Tail Comb",
+        "function": "cut",
+        "hairTypes": [
+          "thick",
+          "curly"
+        ],
+        "size": "8.3\" / 21.2cm",
+        "description": "Fast, clean parting through thick or curly hair.",
+        "detail": "Hook end, round tail",
+        "image": "/images/products/126.webp"
+      },
+      {
+        "model": "133",
+        "name": "Hook-End Pin-Tail Comb",
+        "function": "cut",
+        "hairTypes": [
+          "curly"
+        ],
+        "size": "9.4\" / 24cm · Tail 4\" / 10.3cm",
+        "description": "Sectioning and weaving curly hair with one tool.",
+        "detail": "Hook end, thumb rest, metal pin tail",
+        "image": "/images/products/133.webp"
+      },
+      {
+        "model": "150",
+        "name": "Heavy Rat-Tail Comb",
+        "function": "cut",
+        "hairTypes": [
+          "thick",
+          "curly"
+        ],
+        "size": "9.2\" / 23.6cm · 0.7cm heavy body",
+        "description": "Rigid sectioning through coarse, thick or curly hair on busy days.",
+        "detail": "",
+        "image": "/images/products/150.webp"
+      },
+      {
+        "model": "104",
+        "name": "Foiling Rat-Tail Comb",
+        "function": "colour",
+        "hairTypes": [
+          "fine"
+        ],
+        "size": "7.9\" / 20.3cm",
+        "description": "Everyday foil placement on narrow to medium sections.",
+        "detail": "Rat tail",
+        "image": "/images/products/104.webp"
+      },
+      {
+        "model": "135",
+        "name": "Weaving Pin-Tail Comb",
+        "function": "colour",
+        "hairTypes": [
+          "medium",
+          "curly"
+        ],
+        "size": "9.4\" / 24cm · Tail 4\" / 10.3cm",
+        "description": "One-handed weaving and foil anchor on long colour sessions.",
+        "detail": "Hook end, thumb rest, metal pin tail",
+        "image": "/images/products/135.webp"
+      },
+      {
+        "model": "134",
+        "name": "Hook-End Foiling Comb",
+        "function": "colour",
+        "hairTypes": [
+          "fine"
+        ],
+        "size": "8.5\" / 21.8cm",
+        "description": "General foil work.",
+        "detail": "Hook end, thumb rest, rat tail",
+        "image": "/images/products/134.webp"
+      },
+      {
+        "model": "123",
+        "name": "Long Pin-Tail Comb",
+        "function": "colour",
+        "hairTypes": [
+          "medium",
+          "thick"
+        ],
+        "size": "9.8\" / 25cm · Tail 4.9\" / 12.5cm",
+        "description": "Wide sections, foils and clean partings.",
+        "detail": "Longest metal tip",
+        "image": "/images/products/123.webp"
+      },
+      {
+        "model": "105",
+        "name": "Foiling Pin-Tail Comb",
+        "function": "colour",
+        "hairTypes": [
+          "medium",
+          "thick"
+        ],
+        "size": "9.5\" / 24.3cm · Tail 4.8\" / 12.3cm",
+        "description": "Wider horizontal partings for foils.",
+        "detail": "Long tail",
+        "image": "/images/products/105.webp"
+      },
+      {
+        "model": "125",
+        "name": "Highlighting Pin-Tail Comb",
+        "function": "colour",
+        "hairTypes": [
+          "thick",
+          "curly"
+        ],
+        "size": "9.8\" / 25cm · Tail 4.8\" / 12.3cm",
+        "description": "Full-head balayage or wide foil sheets in one sweep.",
+        "detail": "Longest quick-highlights comb",
+        "image": "/images/products/125.webp"
+      },
+      {
+        "model": "124",
+        "name": "Teasing Round-Tail Comb",
+        "function": "colour",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "8.2\" / 20.8cm",
+        "description": "Root lift at the crown before foiling.",
+        "detail": "Round tail, teasing teeth",
+        "image": "/images/products/124.webp"
+      },
+      {
+        "model": "615",
+        "name": "Coarse & Fine Barber Comb",
+        "function": "barber",
+        "hairTypes": [
+          "all"
+        ],
+        "size": "7.16\" / 18.2cm",
+        "description": "Detangle, then cut, off the same comb: fades to the skin line.",
+        "detail": "Pronounced coarse-to-fine taper",
+        "image": "/images/products/615.webp"
+      },
+      {
+        "model": "605",
+        "name": "Taper Comb",
+        "function": "barber",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "7\" / 17.8cm",
+        "description": "Coarse-to-fine taper for barbering transitions.",
+        "detail": "Coarse-to-fine taper",
+        "image": "/images/products/605.webp"
+      },
+      {
+        "model": "303",
+        "name": "Short Fade Comb",
+        "function": "barber",
+        "hairTypes": [
+          "all"
+        ],
+        "size": "6.6\" / 16.9cm",
+        "description": "The closest fade zones, inside the hairline at nape and temple.",
+        "detail": "Fade Master: shortest",
+        "image": "/images/products/303.webp"
+      },
+      {
+        "model": "606",
+        "name": "Long Taper Comb",
+        "function": "barber",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "7.4\" / 19cm",
+        "description": "The same taper with more reach on a fuller head.",
+        "detail": "Longer coarse-to-fine taper",
+        "image": "/images/products/606.webp"
+      },
+      {
+        "model": "301",
+        "name": "Medium Fade Comb",
+        "function": "barber",
+        "hairTypes": [
+          "all"
+        ],
+        "size": "7.04\" / 17.9cm",
+        "description": "Blending between guard lengths in the middle of the head.",
+        "detail": "Fade Master: mid-length",
+        "image": "/images/products/301.webp"
+      },
+      {
         "model": "514A",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
+        "name": "Fine Clipper Comb",
+        "function": "barber",
+        "hairTypes": [
+          "fine"
+        ],
+        "size": "8.6\" / 22cm",
+        "description": "All-purpose barbering with a secure grip, for fine or short hair.",
+        "detail": "Fine teeth, textured grip",
         "image": "/images/products/514A.webp"
       },
       {
+        "model": "302",
+        "name": "Long Fade Comb",
+        "function": "barber",
+        "hairTypes": [
+          "all"
+        ],
+        "size": "7.3\" / 18.6cm",
+        "description": "Full-head and crown fades in one longer stroke.",
+        "detail": "Fade Master: longest",
+        "image": "/images/products/302.webp"
+      },
+      {
         "model": "514B",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
+        "name": "Medium Clipper Comb",
+        "function": "barber",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "8.6\" / 22cm",
+        "description": "Everyday barbering on medium hair, between the fine 514A and the wide 514C.",
+        "detail": "Medium teeth, textured grip",
         "image": "/images/products/514B.webp"
       },
       {
         "model": "514C",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
+        "name": "Wide-Tooth Clipper Comb",
+        "function": "barber",
+        "hairTypes": [
+          "thick",
+          "curly"
+        ],
+        "size": "8.6\" / 22cm",
+        "description": "The bulk and detangle pass on a dense head.",
+        "detail": "Wide teeth, textured grip",
         "image": "/images/products/514C.webp"
       },
       {
+        "model": "518B",
+        "name": "Coarse Finger-Hole Barber Comb",
+        "function": "barber",
+        "hairTypes": [
+          "thick"
+        ],
+        "size": "7.9\" / 20.3cm",
+        "description": "A compact finger-hole barbering comb.",
+        "detail": "Single finger hole",
+        "image": "/images/products/518B.webp"
+      },
+      {
         "model": "516A",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
+        "name": "Barber Comb",
+        "function": "barber",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "8.1\" / 20.6cm",
+        "description": "A shorter all-purpose barbering comb.",
+        "detail": "Plain handle",
         "image": "/images/products/516A.webp"
       },
       {
+        "model": "143",
+        "name": "Short Pin-Tail Comb",
+        "function": "barber",
+        "hairTypes": [
+          "all"
+        ],
+        "size": "9.5\" / 24.1cm · Tail 4.3\" / 11.1cm",
+        "description": "Nape, ears and short barber cuts, where a long tail gets in the way.",
+        "detail": "Shortest metal tip",
+        "image": "/images/products/143.webp"
+      },
+      {
         "model": "516B",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
+        "name": "Honeycomb-Grip Barber Comb",
+        "function": "barber",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "8.07\" / 20.5cm",
+        "description": "Barbering with a secure hold, even with wet hands.",
+        "detail": "Honeycomb-textured grip",
         "image": "/images/products/516B.webp"
       },
       {
         "model": "518A",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
+        "name": "Fine Finger-Hole Barber Comb",
+        "function": "barber",
+        "hairTypes": [
+          "thick"
+        ],
+        "size": "7.9\" / 20.3cm",
+        "description": "Close work held tight to the curve of the head.",
+        "detail": "Finger-hole grip",
         "image": "/images/products/518A.webp"
       },
       {
-        "model": "518B",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/518B.webp"
-      },
-      {
-        "model": "601",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/601.webp"
-      },
-      {
-        "model": "602",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/602.webp"
-      },
-      {
-        "model": "603",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/603.webp"
-      },
-      {
-        "model": "604",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/604.webp"
-      },
-      {
-        "model": "605",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/605.webp"
-      },
-      {
-        "model": "606",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/606.webp"
-      },
-      {
-        "model": "608",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/608.webp"
-      },
-      {
-        "model": "609",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/609.webp"
-      },
-      {
-        "model": "610",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/610.webp"
-      },
-      {
-        "model": "611",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/611.webp"
-      },
-      {
-        "model": "615",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
-        "image": "/images/products/615.webp"
-      },
-      {
         "model": "B1",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
+        "name": "Blostyler Wide Blow-Dry Comb",
+        "function": "finish",
+        "hairTypes": [
+          "thick",
+          "curly"
+        ],
+        "size": "9.1\" / 23.2cm",
+        "description": "Full-head brush-free blow-dry for maximum volume.",
+        "detail": "Deepest, widest claw",
         "image": "/images/products/B1.webp"
       },
       {
+        "model": "505",
+        "name": "Afro Pick",
+        "function": "finish",
+        "hairTypes": [
+          "curly"
+        ],
+        "size": "6.8\" / 17.5cm",
+        "description": "Lifts and separates curls without flattening the pattern.",
+        "detail": "Pick with ebonite tines",
+        "image": "/images/products/505.webp"
+      },
+      {
         "model": "B2",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
+        "name": "Blostyler Short Blow-Dry Comb",
+        "function": "finish",
+        "hairTypes": [
+          "medium"
+        ],
+        "size": "6.4\" / 16.5cm",
+        "description": "Brush-free blow-drying of sections and shorter hair.",
+        "detail": "Compact claw, short handle",
         "image": "/images/products/B2.webp"
       },
       {
         "model": "B3",
-        "name": "",
-        "function": "",
-        "hairTypes": [],
-        "size": "",
-        "description": "",
+        "name": "Blostyler Tail Blow-Dry Comb",
+        "function": "finish",
+        "hairTypes": [
+          "fine",
+          "medium"
+        ],
+        "size": "7.4\" / 18.8cm",
+        "description": "The entry point into brush-free blow-drying.",
+        "detail": "Textured cross-hatch grip",
         "image": "/images/products/B3.webp"
+      },
+      {
+        "model": "203",
+        "name": "Backcombing Comb",
+        "function": "finish",
+        "hairTypes": [
+          "fine",
+          "medium"
+        ],
+        "size": "7\" / 17.8cm",
+        "description": "Root lift and backcombing on short to medium hair.",
+        "detail": "Teasing teeth",
+        "image": "/images/products/203.webp"
+      },
+      {
+        "model": "602",
+        "name": "Large Pocket Comb",
+        "function": "carry",
+        "hairTypes": [
+          "all"
+        ],
+        "size": "5.9\" / 15.2cm",
+        "description": "The apron comb for everyday touch-ups.",
+        "detail": "Longest pocket comb, coarse and fine",
+        "image": "/images/products/602.webp"
+      },
+      {
+        "model": "604",
+        "name": "Fine Pocket Comb",
+        "function": "carry",
+        "hairTypes": [
+          "all"
+        ],
+        "size": "5\" / 12.7cm",
+        "description": "A compact comb for the pocket.",
+        "detail": "Fine teeth only",
+        "image": "/images/products/604.webp"
+      },
+      {
+        "model": "603",
+        "name": "Coarse & Fine Pocket Comb",
+        "function": "carry",
+        "hairTypes": [
+          "all"
+        ],
+        "size": "5\" / 12.7cm",
+        "description": "A compact comb for the pocket.",
+        "detail": "Coarse and fine teeth",
+        "image": "/images/products/603.webp"
+      },
+      {
+        "model": "601",
+        "name": "Nit & Lice Comb",
+        "function": "carry",
+        "hairTypes": [
+          "all"
+        ],
+        "size": "3.4\" / 8.6cm",
+        "description": "Detection and removal of nits and lice.",
+        "detail": "Very fine double-row teeth",
+        "image": "/images/products/601.webp"
       }
-    ]
+    ],
+    "rangeKicker": "The range at a glance",
+    "rangeTitle": "Six functions, four hair types, sixty-five combs.",
+    "rangeIntro": "Read across for the hair, down for the function. A comb tagged for two hair types appears in both columns."
   },
   "contact.page": {
     "seoTitle": "Contact — PEGASUS® · Presto Industries, Mumbai",

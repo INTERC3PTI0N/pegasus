@@ -14,6 +14,3 @@ export const findProduct = (c: Catalogue, model: string) =>
 /** Hair-type tags a comb carries, resolved to their names (unknown ids are dropped). */
 export const hairTypeNames = (c: Catalogue, p: Product) =>
   p.hairTypes.map((id) => c.hairTypes.find((h) => h.id === id.toLowerCase())?.name).filter(Boolean) as string[];
-
-/** Natural model order: 101 < 121 < 514A < 514B < B1. */
-export const byModel = (a: Product, b: Product) => a.model.localeCompare(b.model, undefined, { numeric: true });

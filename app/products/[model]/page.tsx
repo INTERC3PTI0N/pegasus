@@ -48,6 +48,7 @@ export default async function ProductPage({ params }: { params: Promise<{ model:
               <p className="mono-tag text-xs text-accent">PEGASUS® Hard Rubber (Ebonite) · Model {p.model}</p>
               <h1 className="editorial-text text-5xl md:text-6xl text-ink mt-3">{productName(p)}</h1>
               {p.size && <p className="text-sm text-silver mt-2">{p.size}</p>}
+              {p.detail && <p className="text-sm text-silver">{p.detail}</p>}
             </div>
 
             {p.description && <p className="text-base text-ink/80 leading-[1.8]">{p.description}</p>}

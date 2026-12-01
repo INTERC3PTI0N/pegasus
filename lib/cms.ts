@@ -18,6 +18,8 @@ export type Product = {
   hairTypes: string[];
   size: string;
   description: string;
+  /** Catalogue detail line, e.g. "Wider tooth gap". */
+  detail?: string;
   image: string;
 };
 export type Catalogue = Omit<SiteContent['products.catalogue'], 'products'> & { products: Product[] };

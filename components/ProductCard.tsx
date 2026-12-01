@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type { Catalogue, Product } from '@/lib/cms';
 import { hairTypeNames, productHref, productName, productUse } from '@/lib/products';
 
-/** Catalogue card: "211 Sectioning Cutting Comb", its use line, size, and function + hair-type tags. */
+/** Catalogue card, as printed: "211 Sectioning Cutting Comb", use line, size, detail and hair-type tags. */
 export default function ProductCard({ product: p, catalogue }: { product: Product; catalogue: Catalogue }) {
   const fn = catalogue.functions.find((f) => f.id === p.function);
   const hair = hairTypeNames(catalogue, p);
@@ -24,10 +24,15 @@ export default function ProductCard({ product: p, catalogue }: { product: Produc
       <div className="p-4 flex flex-col gap-2 flex-1">
         <h3 className="editorial-text text-xl text-ink group-hover:text-accent transition-colors leading-tight">{productName(p)}</h3>
         {use && <p className="text-[13px] text-ink/70 leading-snug">{use}</p>}
-        {p.size && <p className="text-xs text-silver">{p.size}</p>}
-        {(fn || hair.length > 0) && (
-          <ul className="flex flex-wrap gap-1.5 mt-auto pt-1">
-            {fn && <li className="mono-tag text-[10px] px-2 py-1 bg-accent/10 text-accent">{fn.name}</li>}
+        {(p.size || p.detail) && (
+          <p className="text-xs text-silver leading-snug">
+            {p.size}
+            {p.size && p.detail && <br />}
+            {p.detail}
+          </p>
+        )}
+        {hair.length > 0 && (
+          <ul className="flex flex-wrap gap-1.5 mt-auto pt-1" aria-label={fn ? `${fn.name} · hair types` : 'Hair types'}>
             {hair.map((h) => (
               <li key={h} className="mono-tag text-[10px] px-2 py-1 border border-black/10 text-ink/60">{h}</li>
             ))}
