@@ -36,6 +36,20 @@ export default async function AboutPage() {
         <p className="text-lg md:text-2xl leading-[1.6] mt-5">{a.statement}</p>
       </section>
 
+      {/* Vision & Mission */}
+      <section className="max-w-6xl mx-auto mt-px grid md:grid-cols-2 gap-px bg-black/10 border border-black/10 border-t-0">
+        {[
+          { title: a.visionTitle, text: a.vision },
+          { title: a.missionTitle, text: a.mission },
+        ].map((b) => (
+          <div key={b.title} className="bg-white p-8 md:p-12">
+            <h2 className="editorial-text text-3xl md:text-4xl text-ink">{b.title}</h2>
+            <span className="block h-px w-10 bg-accent mt-4 mb-6" />
+            <p className="text-base md:text-lg text-ink/80 leading-[1.8]">{b.text}</p>
+          </div>
+        ))}
+      </section>
+
       {/* Our story */}
       <section className="max-w-6xl mx-auto mt-24">
         <h2 className="editorial-text text-4xl md:text-5xl text-ink mb-12">{a.timelineTitle}</h2>
